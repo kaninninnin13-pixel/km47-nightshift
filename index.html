@@ -2,7 +2,25 @@
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;background:#090e12;color:#faf2df;font:17px/1.75 Tahoma,system-ui,sans-serif}body{margin:0}a{color:inherit;text-decoration:none}header,footer,.row{display:flex;align-items:center;justify-content:space-between}header{position:absolute;inset:0 6% auto;height:90px;border-bottom:1px solid #ffffff35;z-index:1}header img{width:49px;vertical-align:middle}nav{display:flex;gap:32px;font-size:15px}a:hover,summary:hover{color:#ff9860}main{min-height:clamp(710px,93svh,990px);display:flex;align-items:center;position:relative;background:linear-gradient(0deg,#090e12,transparent 24%),linear-gradient(90deg,#070e14 2%,#070e14de 24%,#070e1410 72%),url(station.png) right center/78% 100% no-repeat;padding:126px 7% 92px;isolation:isolate}main:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 3px,#040a0e33 3px 4px);z-index:-1}small,.time,footer{font:14px 'Courier New',monospace;letter-spacing:2px;color:#ff995e;font-weight:bold}.time{position:absolute;right:6%;bottom:52px;color:#eeeeea}i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff582d;box-shadow:0 0 12px #f52;margin-right:9px}h1{font:normal clamp(90px,13.5vw,212px)/.98 Impact,'Arial Black',sans-serif;letter-spacing:.013em;margin:20px 0 6px;color:#fff2d3;text-shadow:3px 2px #782e21,-2px -1px #24606b}h1 span{color:#ff642e}h2,h3{margin:0;line-height:1.4}h2{font-size:clamp(24px,3vw,45px)}p{color:#c3c8ca;max-width:520px;margin:22px 0 32px}.btn{display:inline-flex;align-items:center;gap:15px;border:0;background:#ff703b;color:#120e0c;padding:17px 26px;border-radius:4px;font:bold 18px Tahoma,system-ui;cursor:pointer}.btn:hover{background:#ff9262;color:#090e12}.btn svg{width:21px}#status{font-size:14px;color:#ccd1d2;margin-top:12px;max-width:430px}section,footer{width:86%;margin:auto;padding:56px 0;border-top:1px solid #364044}h3{font-size:30px}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}figure{margin:0}figure img{width:100%;aspect-ratio:16/9;object-fit:cover;cursor:zoom-in;transition:.25s;display:block}figure img:hover{filter:brightness(1.25)}figcaption{margin-top:10px;color:#d5c9b9}details{border-bottom:1px solid #30373c;padding:18px 0}summary{cursor:pointer}details p{max-width:800px;margin:14px 0}dialog{background:#090e12;color:white;padding:8px;border:1px solid #52616b;max-width:95vw}dialog::backdrop{background:#000d}dialog img{max-width:90vw;max-height:78vh;display:block}dialog button{cursor:pointer;background:transparent;color:white;border:0;padding:12px;font-size:16px}footer{color:#a6afb4;letter-spacing:1px}code{overflow-wrap:anywhere;font-size:14px}
 @media(max-width:760px){header{height:72px}main>div:first-child{width:100%;min-width:0}main small{letter-spacing:1px;font-size:12px}nav{flex-wrap:wrap}html{overflow-wrap:break-word}nav{gap:16px;font-size:14px}main{background:linear-gradient(0deg,#090e12 39%,transparent 77%,#070e1477),url(station.png) center 45px/auto 410px no-repeat;align-items:end;padding:310px 6% 48px;min-height:0}h1{font-size:29vw}p{font-size:16px}.gallery{grid-template-columns:1fr;gap:26px}.time,.row small{display:none}.btn{font-size:16px;padding:16px 18px}section{padding:36px 0}h3{font-size:25px}footer{font-size:12px}nav a:first-child{display:none}}
+</style><style>
+header img{border-radius:8px}header>a:after{content:"KM 47";margin-left:12px;font:bold 19px monospace;letter-spacing:3px}
+nav a:last-child{color:#ff996a}
+main{background-size:auto,auto,cover;background-position:center}
+main small{border-left:3px solid #ff7137;padding-left:12px}
+.btn{box-shadow:0 6px 32px #fa561526;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-3px)}
+.gallery{counter-reset:shot}
+figure{position:relative;overflow:hidden;counter-increment:shot;border:1px solid #354149;border-radius:8px;margin:0}
+figure:before{content:"CAM 0" counter(shot);position:absolute;top:14px;left:14px;background:#050d10cf;color:#ffe1bd;font:12px monospace;padding:5px 9px;letter-spacing:2px;pointer-events:none;z-index:1}
+figure img{transition:filter .3s}figure img:hover{filter:brightness(1.25)}
+figcaption{padding:14px 18px;background:#111a20}
+details[open] summary{color:#ff9860}
+:focus-visible{outline:3px solid #ffb48a;outline-offset:4px}
+@media(max-width:820px){header>a:after{display:none}main{background-size:auto,auto,cover;background-position:65% center}main:before{background:linear-gradient(0deg,#090e12 2%,#050c11ba 65%,#070a0d80)}nav{gap:12px;font-size:13px}.btn{font-size:16px;padding:16px}header img{width:36px}}
+@media(max-width:420px){nav a:first-child,.row small{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
 </style>
+
 <header><a href="#home"><img alt="KM 47" src="icon.png"></a><nav><a href="#home">หน้าแรก</a><a href="#screens">ภาพในเกม</a><a href="#help">วิธีเล่น</a><a href="#download">ดาวน์โหลด</a></nav></header>
 <main id="home"><div><small>NIGHT SHIFT / WINDOWS  ·  V6.0</small><h1>KM <span>47</span></h1><h2>กะสุดท้ายที่กิโลเมตร 47</h2>
 <p>คืนวันศุกร์ เติ้ลมารับกะดึกที่ปั๊มริมทางเป็นคืนแรก<br>แต่ในสมุดส่งกะมีคนเซ็นชื่อเขาไว้แล้ว เมื่อสิบห้านาทีก่อน</p>
@@ -19,5 +37,17 @@
 <footer>KM 47 &nbsp; / &nbsp; NIGHT SHIFT<a href="#home">กลับด้านบน</a></footer><dialog><img alt=""><button>ปิดภาพ ×</button></dialog>
 <script>
 const modal=document.querySelector('dialog');for(const img of document.querySelectorAll('figure img')){img.tabIndex=0;img.setAttribute('role','button');img.onclick=()=>{modal.firstChild.src=img.src;modal.firstChild.alt=img.alt;modal.showModal()};img.onkeydown=e=>{if(e.key==='Enter')img.click()}}modal.onclick=()=>modal.close();
+const link=document.querySelector('#download'),statusLine=document.querySelector('#status');
+const windows=/^Win/i.test(navigator.userAgentData?.platform||navigator.platform);
+if(!windows){
+ link.removeAttribute('href');link.removeAttribute('download');link.tabIndex=0;link.setAttribute('role','button');
+ link.textContent='คัดลอกลิงก์ไปเปิดบน Windows';
+ document.querySelector('nav a:last-child').textContent='ลิงก์เกม';
+ statusLine.textContent='เล่นได้เฉพาะ Windows 64 บิต';
+ link.onclick=async()=>{const url=location.origin+location.pathname;try{await navigator.clipboard.writeText(url);statusLine.textContent='คัดลอกแล้ว • เปิดลิงก์บน Windows 64 บิต'}catch{prompt('คัดลอกลิงก์เกม',url)}};
+ link.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();link.click()}};
+}
 </script></html>
+
+
 
