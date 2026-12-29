@@ -4,9 +4,9 @@
 
 > เติ้ลเพิ่งมาถึงปั๊มเป็นครั้งแรก แต่ลายเซ็นของเขาอยู่ในสมุดส่งกะมาตั้งแต่สิบห้านาทีก่อน
 
-**[ดาวน์โหลด KM47.exe สำหรับ Windows 64 บิต](https://github.com/kaninninnin13-pixel/km47-nightshift/releases/download/v6.0/KM47.exe)**　 · 　[ดูภาพและวิธีเล่น](https://kaninninnin13-pixel.github.io/km47-nightshift/)
+**[ดาวน์โหลด KM47.exe สำหรับ Windows 64 บิต](https://github.com/kaninninnin13-pixel/km47-nightshift/releases/download/v7.0-beta.2/KM47.exe)**　 · 　[ดูภาพและวิธีเล่น](https://kaninninnin13-pixel.github.io/km47-nightshift/)
 
-V6.0　/　180.5 MB　/　ไทย • English　/　2 ตอนจบ
+V7 BETA 2　/　184.6 MB　/　ไทย • English　/　2 ตอนจบหลักและบทสรุปลับ
 
 | ร้านยามดึก | ลูกค้าคนสุดท้าย |
 |---|---|
@@ -15,3 +15,11 @@ V6.0　/　180.5 MB　/　ไทย • English　/　2 ตอนจบ
 เปิดไฟล์เกมโดยตรง ใช้ **E** โต้ตอบ **T** เปิดมือถือ และ **H** ดูคำใบ้
 
 เกมมีแสงกะพริบและเสียงตกใจ
+
+## ตรวจภาพใน V7
+
+กด **G** เมื่อจบงานแต่ละบท ใช้ **Space** หยุดภาพในแถบสีทอง แล้วตามจุดตรวจในร้าน หรือกด **R** ข้ามรอบ
+
+**Z** ขยายภาพ · **Q** หมุน · **B** พลิก · **Q ค้างใกล้ประตู** แง้มดู
+
+ไมค์เป็นตัวเลือกและปิดไว้ตามค่าเริ่มต้น รุ่นนี้อยู่ระหว่างทดสอบ [รุ่นก่อนหน้า V6](https://github.com/kaninninnin13-pixel/km47-nightshift/releases/tag/v6.0)
