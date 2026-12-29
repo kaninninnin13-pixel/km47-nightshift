@@ -1,3 +1,5 @@
+> เกมย้ายไปที่ [เรื่องที่ยังจำ / Still Remember](https://kaninninnin13-pixel.github.io/still-remember/) แล้ว หน้าเดิมนี้เก็บไฟล์ KM 47 รุ่นก่อนหน้าไว้
+
 # KM 47  ·  กะสุดท้ายที่กิโลเมตร 47
 
 [![ปั๊มกิโลเมตร 47](station.png)](https://kaninninnin13-pixel.github.io/km47-nightshift/)
